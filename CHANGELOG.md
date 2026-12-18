@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-18)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
+-   [`23893aa`](https://github.com/stdlib-js/stdlib/commit/23893aa10ae9376cd48d3702a87c546b67113f91) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/entropy` [(#17069)](https://github.com/stdlib-js/stdlib/pull/17069) _(by Razeen Shaheed)_
 -   [`0527c5a`](https://github.com/stdlib-js/stdlib/commit/0527c5afed3dd53b553813783d0c2a72044a2cc9) - **test:** migrate `stats/base/dists/erlang/entropy` to ULP-based assertions [(#14438)](https://github.com/stdlib-js/stdlib/pull/14438) _(by Philipp Burckhardt)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
 
@@ -25,9 +27,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
